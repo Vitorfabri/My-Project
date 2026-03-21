@@ -1,0 +1,28 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    
+}
+
+.imagem-wesker {
+    display: block;
+    margin: 20px auto; /* Centraliza horizontalmente */
+    width: 400px;      /* Define um tamanho fixo */
+    border: 3px solid #ff0000; /* Uma borda vermelha pra combinar com o Wesker */
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5); /* Um brilho sinistro em volta */
+    border-radius: 8px;
+}
+
+button {
+    background-color: #00c853;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #009624;
+}
